@@ -1,6 +1,6 @@
 services:
   backend:
-    image: zimengxiong/excalidash-backend:0.6.0@sha256:cbdab75f31b21e342b464d6404a454791e5da7452e3614b137021a800fc4cac6
+    image: zimengxiong/excalidash-backend:0.7.1@sha256:8580a92080613ba7c00783a384d6dc60b545fe95e887c90a142e8bcba2321086
     init: true
     env_file:
       - ${EXCALIDRAW_ENV_FILE:-/etc/homeserver/excalidraw.env}
