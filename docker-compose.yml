@@ -39,7 +39,7 @@ services:
       start_period: 30s
 
   frontend:
-    image: zimengxiong/excalidash-frontend:0.6.0@sha256:4ec5b20c03034b96d37cfb87b5c39e9cc5958441a3abd8dcc413d11dfb11809c
+    image: zimengxiong/excalidash-frontend:0.8.0@sha256:73309deaf8006bca9c0e6e8783233b6c19a64dbc5d5fe74b9867f9eca0ad049a
     environment:
       BACKEND_URL: backend:8000
     depends_on:
